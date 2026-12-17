@@ -1,1 +1,0 @@
-An imbalanced financial fraud detection project in Python featuring behavioral feature engineering, leakage-free pipelines, multi-model benchmarking (Logistic Regression, Random Forest, tuned RBF SVM, Isolation Forest), threshold optimization, unit tests, and a research report.
