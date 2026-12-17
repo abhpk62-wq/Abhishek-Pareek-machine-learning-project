@@ -1,1 +1,0 @@
-An end-to-end NLP email spam detection pipeline in Python featuring text normalization, TF-IDF feature extraction, multi-model benchmarking (Naive Bayes, Logistic Regression, Linear SVM), CLI inference, and unit tests.
